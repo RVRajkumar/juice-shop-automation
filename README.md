@@ -740,7 +740,7 @@ https://github.com/RVRajkumar/juice-shop-automation
 
 ## 👨‍💻 Author
 
-**Rajkumar Veerakumar**
+**Rajkumar R V**
 
 GitHub:
 
